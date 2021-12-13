@@ -8,7 +8,7 @@ Thank you to every past and present [[Sponsors]] for making this project possibl
 - [Helper](#Helper)
 - [Malware Naming ](#Malware-Naming )
 - [Engine](#Engine)
-- [Engine](#Manager)
+- [Manager](#Manager)
 
 ----
 
