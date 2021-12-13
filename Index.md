@@ -4,11 +4,11 @@ Thank you to every past and present [[Sponsors]] for making this project possibl
 
 # Index
 
-- [Core](#Core)
-- [Helper](#Helper)
-- [Malware Naming ](#Malware-Naming )
-- [Engine](#Engine)
-- [Manager](#Manager)
+1.  [Core](#Core)
+1.  [Helper](#Helper)
+1.  [Malware Naming ](#Malware-Naming )
+1.  [Engine](#Engine)
+1.  [Manager](#Manager)
 
 ----
 
