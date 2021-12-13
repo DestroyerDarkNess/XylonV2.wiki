@@ -21,5 +21,5 @@ The Benefits Included Are The Following:
    - Discord: `Destroyer#8328`
    - E-mail : `s4lsalsoft@gmail.com`
 
-**Payments can be through Paypal or Ethereum**
+**By purchasing the license, you will obtain distribution rights for your software without limitations [Until the license expires].**
 
