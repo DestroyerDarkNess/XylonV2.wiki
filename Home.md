@@ -3,7 +3,7 @@ Contents
 
 Here you can find information and tutorials on how to start using the **API** in **your project**!
 
-- [Getting Started](https://github.com/ZeBobo5/Vlc.DotNet/wiki/Getting-started)
+- [Getting Started](https://github.com/DestroyerDarkNess/XylonV2/wiki/Getting-Started)
 
 Participation
 --------------
