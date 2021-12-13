@@ -34,6 +34,6 @@ XylonV2.Modules.Initialization(); //Or XylonV2.Modules.Initialization("API Key")
 ```
 - vb
 ```vb
-XylonV2.Modules.Initialization(); //Or XylonV2.Modules.Initialization("API Key");
+XylonV2.Modules.Initialization(); 'Or XylonV2.Modules.Initialization("API Key");
 ```
 
