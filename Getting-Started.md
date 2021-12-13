@@ -1,13 +1,11 @@
 ## Concepts
 
-[VLC](https://github.com/videolan/vlc) is a popular, multiplatform, open-source media player that can read a wide range of media. It comes with a bunch of plugins that allows it to perform many tasks beyond just playing a video.
+[Xylon](https://github.com/DestroyerDarkNess/XylonV2) is an open-source antivirus API that can do a wide range of things. It comes with a bunch of plugins that allow you to do many tasks beyond just parsing a file.
 
-VLC is an executable file, but all its features are available to application developers thanks to [libvlc](https://wiki.videolan.org/LibVLC/), a C library.
+The objective of this project is to provide a series of useful tools for the development of your .Net application on security / maintenance issues for your PC.
 
-The goal of this project is to provide a .Net abstraction over libvlc, allowing you to embed (lib)VLC features into your WinForms or WPF applications. In most cases, you want to embed a media player in your app, so that you can play your last summer holidays movie or play a RTSP stream from you network security camera.
-
-**Note:** Now that you are familiar with those concepts, it is important to remember that when you have any issue when using this library, for example a decoding failure, it is probably not Vlc.DotNet's fault.
-Before posting any issue on this repository, please check with VLC before, and try upgrading the libvlc you are using.
+**Note:** Now that you are familiar with those concepts, it is important to remember that when you have a problem using this library, for example a crash and alert from your antivirus solution, it is probably not XylonV2's fault.
+Before posting any problems in this repository, consult my discord beforehand and try to update the library you are using.
 
 ## OK, but how do I create my app?
 
