@@ -2,7 +2,7 @@ Welcome to the XylonV2 wiki! **You should start** [HERE](https://github.com/Dest
 
 ### API KEY
 
-The license for this API You can get it for as little as `$25 per year`
+The license for this API You can get it for as little as `$50 per year`
 
 The Benefits Included Are The Following:
 
